@@ -1,7 +1,7 @@
-7d36e3797c38cc6294f51c83b73fa13c *DESCRIPTION
+91757cb85936d0c0c269721065be3a46 *DESCRIPTION
 322df2a645de1f26b28380cc5e007be4 *LICENSE
 ee876bd1d6662629f7f4756660f717e7 *NAMESPACE
-169741b7db1ec278153b457ee832f5a1 *NEWS.md
+7b788de2a74769dbfdb28f36445e8169 *NEWS.md
 c4545bbfcf8888a671d539c8d09ae0a8 *R/chat.R
 ca4933ea1ed6c9f797eec00a1353c115 *R/chat_oop.R
 3c0aaaf541e0254a74aef0214c5583d9 *R/conditions.R
@@ -86,7 +86,7 @@ fff3923dbcf5232dbf1a1602102d51e0 *tests/testthat/helper-brace-probe.R
 b31806eddfb41fcd6fb650cdeb897cd8 *tests/testthat/helper-chat-bodies.R
 e74b411ec666bcc890af223737d5104f *tests/testthat/helper-conditions.R
 9aaad0a8a5fcae6dd59269e6e5dc02eb *tests/testthat/helper-json-forms.R
-9a9a36af2b2b4f075fe75904716b5cab *tests/testthat/helper-mock-http.R
+15604efe20dea2d06baadc05cdb9e90b *tests/testthat/helper-mock-http.R
 03bd6056b1c73463936bd40f2cbcd243 *tests/testthat/helper-model-check.R
 99732a9b200020a40ee12f2302aaaf3e *tests/testthat/helper-ports.R
 9c4652017ca41203e405f770780244fb *tests/testthat/helper-skips.R
@@ -145,7 +145,7 @@ a10447fa3df7b4d288963de62d33e7cb *tests/testthat/test-list.R
 2a6d077ef6a3a504bd0a3fe03236d7a8 *tests/testthat/test-load.R
 9ed4f24a21e95e066ded1221f8da3210 *tests/testthat/test-long-prompts.R
 ac227022b252d2985aa11f4e735c4aa1 *tests/testthat/test-missing-result-warnings.R
-428b0642ffae9ec77d3f1ec4fabc96ba *tests/testthat/test-mock-http-helper.R
+b8e96ace2d4ccdeb637ad7bd6c3564d4 *tests/testthat/test-mock-http-helper.R
 172ac7ad782de22a84917d9b34d8146b *tests/testthat/test-model-check.R
 92a83fefafd5277cb27f0d2348683df0 *tests/testthat/test-model-list-shape.R
 5a706cf776ddbe476e31e7da305e4a62 *tests/testthat/test-model-stops.R
